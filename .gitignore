@@ -1,3 +1,7 @@
+<<<<<<< HEAD
 node_modules/
 .vscode/extensions/
 dist/
+=======
+target/
+>>>>>>> 21b974b2c0c97ddc5ee54b5263c22b75ee7db233
