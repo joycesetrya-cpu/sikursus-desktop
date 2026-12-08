@@ -131,10 +131,13 @@ public class DashboardFrame extends JFrame {
         JMenu mTransaksi = menu("Transaksi");
         JMenuItem miDaftarAwal = item("Pendaftaran Awal", true);
         JMenuItem miDaftarKursus = item("Pendaftaran Kursus", true);
+        JMenuItem miPembayaran = item("Pembayaran", true);
         mTransaksi.add(miDaftarAwal);
         mTransaksi.add(miDaftarKursus);
+        mTransaksi.add(miPembayaran);
         miDaftarAwal.addActionListener(e -> WindowManager.tampilkan("daftarAwal", FormPendaftaranAwal::new));
         miDaftarKursus.addActionListener(e -> WindowManager.tampilkan("daftarKursus", FormPendaftaranKursus::new));
+        miPembayaran.addActionListener(e -> WindowManager.tampilkan("pembayaran", PembayaranFrame::new));
 
         // LAPORAN
         JMenu mLaporan = menu("Laporan");
